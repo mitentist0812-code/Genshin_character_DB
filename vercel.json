@@ -8,11 +8,21 @@
   ],
   "routes": [
     {
+      "src": "/character/(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/element/(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/(.*\\.(?:json|css|js|png|jpg|jpeg|webp))",
+      "dest": "/server.js"
+    },
+    {
       "src": "/(.*)",
-      "dest": "server.js"
+      "dest": "/server.js"
     }
-  ],
-  "env": {
-    "NODE_ENV": "production"
-  }
+  ]
 }
+
