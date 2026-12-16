@@ -1,0 +1,1232 @@
+[
+    {
+        "rank":  4,
+        "name":  "アンバー",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "弓",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "あんばー"
+    },
+    {
+        "rank":  4,
+        "name":  "バーバラ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "ばーばら"
+    },
+    {
+        "rank":  4,
+        "name":  "ベネット",
+        "gender":  "男",
+        "element":  "炎",
+        "weapons":  "片手剣",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "べねっと"
+    },
+    {
+        "rank":  5,
+        "name":  "ディルック",
+        "gender":  "男",
+        "element":  "炎",
+        "weapons":  "両手剣",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "でぃるっく"
+    },
+    {
+        "rank":  4,
+        "name":  "フィッシュル",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "弓",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "ふぃっしゅる"
+    },
+    {
+        "rank":  5,
+        "name":  "ジン",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "片手剣",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "じん"
+    },
+    {
+        "rank":  4,
+        "name":  "ガイア",
+        "gender":  "男",
+        "element":  "氷",
+        "weapons":  "片手剣",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "がいあ"
+    },
+    {
+        "rank":  5,
+        "name":  "クレー",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "法器",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "くれー"
+    },
+    {
+        "rank":  4,
+        "name":  "ノエル",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "両手剣",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "のえる"
+    },
+    {
+        "rank":  4,
+        "name":  "レザー",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "両手剣",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "れざー"
+    },
+    {
+        "rank":  4,
+        "name":  "スクロース",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "すくろーす"
+    },
+    {
+        "rank":  5,
+        "name":  "ウェンティ",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "弓",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "うぇんてぃ"
+    },
+    {
+        "rank":  4,
+        "name":  "リサ",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "法器",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "りさ"
+    },
+    {
+        "rank":  5,
+        "name":  "モナ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "モンド",
+        "version":  "1.0",
+        "hiragana":  "もな"
+    },
+    {
+        "rank":  4,
+        "name":  "北斗",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "両手剣",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "ほくと"
+    },
+    {
+        "rank":  4,
+        "name":  "重雲",
+        "gender":  "男",
+        "element":  "氷",
+        "weapons":  "両手剣",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "ちょううん"
+    },
+    {
+        "rank":  5,
+        "name":  "刻晴",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "片手剣",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "こくせい"
+    },
+    {
+        "rank":  4,
+        "name":  "凝光",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "法器",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "ぎょうこう"
+    },
+    {
+        "rank":  5,
+        "name":  "七七",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "片手剣",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "なな"
+    },
+    {
+        "rank":  4,
+        "name":  "香菱",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "しゃんりん"
+    },
+    {
+        "rank":  4,
+        "name":  "行秋",
+        "gender":  "男",
+        "element":  "水",
+        "weapons":  "片手剣",
+        "from":  "璃月",
+        "version":  "1.0",
+        "hiragana":  "ゆくあき"
+    },
+    {
+        "rank":  4,
+        "name":  "ディオナ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "弓",
+        "from":  "モンド",
+        "version":  "1.1",
+        "hiragana":  "ぢおな"
+    },
+    {
+        "rank":  4,
+        "name":  "辛炎",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "両手剣",
+        "from":  "璃月",
+        "version":  "1.1",
+        "hiragana":  "しんえん"
+    },
+    {
+        "rank":  5,
+        "name":  "鍾離",
+        "gender":  "男",
+        "element":  "岩",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "1.1",
+        "hiragana":  "しょうり"
+    },
+    {
+        "rank":  5,
+        "name":  "タルタリヤ",
+        "gender":  "男",
+        "element":  "水",
+        "weapons":  "弓",
+        "from":  "スネージナヤ",
+        "version":  "1.1",
+        "hiragana":  "たるたりや"
+    },
+    {
+        "rank":  5,
+        "name":  "アルベド",
+        "gender":  "男",
+        "element":  "岩",
+        "weapons":  "片手剣",
+        "from":  "モンド",
+        "version":  "1.2",
+        "hiragana":  "あるべど"
+    },
+    {
+        "rank":  5,
+        "name":  "甘雨",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "弓",
+        "from":  "璃月",
+        "version":  "1.2",
+        "hiragana":  "かんう"
+    },
+    {
+        "rank":  5,
+        "name":  "胡桃",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "1.3",
+        "hiragana":  "ふーたお"
+    },
+    {
+        "rank":  5,
+        "name":  "魈",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "1.3",
+        "hiragana":  "しょう"
+    },
+    {
+        "rank":  4,
+        "name":  "ロサリア",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "長柄武器",
+        "from":  "モンド",
+        "version":  "1.4",
+        "hiragana":  "ろさりあ"
+    },
+    {
+        "rank":  5,
+        "name":  "エウルア",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "両手剣",
+        "from":  "モンド",
+        "version":  "1.5",
+        "hiragana":  "えうるあ"
+    },
+    {
+        "rank":  4,
+        "name":  "煙緋",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "法器",
+        "from":  "璃月",
+        "version":  "1.5",
+        "hiragana":  "えんひ"
+    },
+    {
+        "rank":  5,
+        "name":  "楓原万葉",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "片手剣",
+        "from":  "稲妻",
+        "version":  "1.6",
+        "hiragana":  "かえではらかずは"
+    },
+    {
+        "rank":  5,
+        "name":  "神里綾華",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "片手剣",
+        "from":  "稲妻",
+        "version":  "2.0",
+        "hiragana":  "かみさとあやか"
+    },
+    {
+        "rank":  4,
+        "name":  "早柚",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "両手剣",
+        "from":  "稲妻",
+        "version":  "2.0",
+        "hiragana":  "さゆ"
+    },
+    {
+        "rank":  5,
+        "name":  "宵宮",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "弓",
+        "from":  "稲妻",
+        "version":  "2.0",
+        "hiragana":  "よいみや"
+    },
+    {
+        "rank":  4,
+        "name":  "九条裟羅",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "弓",
+        "from":  "稲妻",
+        "version":  "2.1",
+        "hiragana":  "くじょうさら"
+    },
+    {
+        "rank":  5,
+        "name":  "雷電将軍",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "長柄武器",
+        "from":  "稲妻",
+        "version":  "2.1",
+        "hiragana":  "らいでんしょうぐん"
+    },
+    {
+        "rank":  5,
+        "name":  "珊瑚宮心海",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "稲妻",
+        "version":  "2.1",
+        "hiragana":  "さんごのみやここみ"
+    },
+    {
+        "rank":  5,
+        "name":  "アーロイ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "弓",
+        "from":  "なし",
+        "version":  "2.1",
+        "hiragana":  "あーろい"
+    },
+    {
+        "rank":  4,
+        "name":  "トーマ",
+        "gender":  "男",
+        "element":  "炎",
+        "weapons":  "長柄武器",
+        "from":  "稲妻",
+        "version":  "2.2",
+        "hiragana":  "とーま"
+    },
+    {
+        "rank":  5,
+        "name":  "荒瀧一斗",
+        "gender":  "男",
+        "element":  "岩",
+        "weapons":  "両手剣",
+        "from":  "稲妻",
+        "version":  "2.3",
+        "hiragana":  "あらたきいっと"
+    },
+    {
+        "rank":  4,
+        "name":  "ゴロー",
+        "gender":  "男",
+        "element":  "岩",
+        "weapons":  "弓",
+        "from":  "稲妻",
+        "version":  "2.3",
+        "hiragana":  "ごろー"
+    },
+    {
+        "rank":  5,
+        "name":  "申鶴",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "2.4",
+        "hiragana":  "しんかく"
+    },
+    {
+        "rank":  4,
+        "name":  "雲菫",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "2.4",
+        "hiragana":  "うんきん"
+    },
+    {
+        "rank":  5,
+        "name":  "八重神子",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "法器",
+        "from":  "稲妻",
+        "version":  "2.5",
+        "hiragana":  "やえみこ"
+    },
+    {
+        "rank":  5,
+        "name":  "神里綾人",
+        "gender":  "男",
+        "element":  "水",
+        "weapons":  "片手剣",
+        "from":  "稲妻",
+        "version":  "2.6",
+        "hiragana":  "かみさとあやと"
+    },
+    {
+        "rank":  5,
+        "name":  "夜蘭",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "弓",
+        "from":  "璃月",
+        "version":  "2.7",
+        "hiragana":  "いぇらん"
+    },
+    {
+        "rank":  4,
+        "name":  "久岐忍",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "片手剣",
+        "from":  "稲妻",
+        "version":  "2.7",
+        "hiragana":  "くきしのぶ"
+    },
+    {
+        "rank":  4,
+        "name":  "鹿野院平蔵",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "稲妻",
+        "version":  "2.8",
+        "hiragana":  "しかのいんへいぞう"
+    },
+    {
+        "rank":  4,
+        "name":  "コレイ",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "弓",
+        "from":  "スメール",
+        "version":  "3.0",
+        "hiragana":  "これい"
+    },
+    {
+        "rank":  4,
+        "name":  "ドリー",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "両手剣",
+        "from":  "スメール",
+        "version":  "3.0",
+        "hiragana":  "どりー"
+    },
+    {
+        "rank":  5,
+        "name":  "ティナリ",
+        "gender":  "男",
+        "element":  "草",
+        "weapons":  "弓",
+        "from":  "スメール",
+        "version":  "3.0",
+        "hiragana":  "てぃなり"
+    },
+    {
+        "rank":  4,
+        "name":  "キャンディス",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "長柄武器",
+        "from":  "スメール",
+        "version":  "3.1",
+        "hiragana":  "きゃんでぃす"
+    },
+    {
+        "rank":  5,
+        "name":  "セノ",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "長柄武器",
+        "from":  "スメール",
+        "version":  "3.1",
+        "hiragana":  "せの"
+    },
+    {
+        "rank":  5,
+        "name":  "ニィロウ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "片手剣",
+        "from":  "スメール",
+        "version":  "3.1",
+        "hiragana":  "にぃろう"
+    },
+    {
+        "rank":  4,
+        "name":  "レイラ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "片手剣",
+        "from":  "スメール",
+        "version":  "3.2",
+        "hiragana":  "れいら"
+    },
+    {
+        "rank":  5,
+        "name":  "ナヒーダ",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "法器",
+        "from":  "スメール",
+        "version":  "3.2",
+        "hiragana":  "なひーだ"
+    },
+    {
+        "rank":  4,
+        "name":  "ファルザン",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "弓",
+        "from":  "スメール",
+        "version":  "3.3",
+        "hiragana":  "ふぁるざん"
+    },
+    {
+        "rank":  5,
+        "name":  "放浪者",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "スメール",
+        "version":  "3.3",
+        "hiragana":  "ほうろうしゃ"
+    },
+    {
+        "rank":  4,
+        "name":  "ヨォーヨ",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "長柄武器",
+        "from":  "璃月",
+        "version":  "3.4",
+        "hiragana":  "よぉーよ"
+    },
+    {
+        "rank":  5,
+        "name":  "アルハイゼン",
+        "gender":  "男",
+        "element":  "草",
+        "weapons":  "片手剣",
+        "from":  "スメール",
+        "version":  "3.4",
+        "hiragana":  "あるはいぜん"
+    },
+    {
+        "rank":  4,
+        "name":  "ミカ",
+        "gender":  "男",
+        "element":  "氷",
+        "weapons":  "長柄武器",
+        "from":  "モンド",
+        "version":  "3.5",
+        "hiragana":  "みか"
+    },
+    {
+        "rank":  5,
+        "name":  "ディシア",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "両手剣",
+        "from":  "スメール",
+        "version":  "3.5",
+        "hiragana":  "でぃしあ"
+    },
+    {
+        "rank":  5,
+        "name":  "白朮",
+        "gender":  "男",
+        "element":  "草",
+        "weapons":  "法器",
+        "from":  "璃月",
+        "version":  "3.6",
+        "hiragana":  "びゃくじゅつ"
+    },
+    {
+        "rank":  4,
+        "name":  "カーヴェ",
+        "gender":  "男",
+        "element":  "草",
+        "weapons":  "両手剣",
+        "from":  "スメール",
+        "version":  "3.6",
+        "hiragana":  "かーべ"
+    },
+    {
+        "rank":  4,
+        "name":  "綺良々",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "片手剣",
+        "from":  "稲妻",
+        "version":  "3.7",
+        "hiragana":  "きらら"
+    },
+    {
+        "rank":  4,
+        "name":  "フレミネ",
+        "gender":  "男",
+        "element":  "氷",
+        "weapons":  "両手剣",
+        "from":  "フォンテーヌ",
+        "version":  "4.0",
+        "hiragana":  "ふれみね"
+    },
+    {
+        "rank":  4,
+        "name":  "リネット",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "片手剣",
+        "from":  "フォンテーヌ",
+        "version":  "4.0",
+        "hiragana":  "りねっと"
+    },
+    {
+        "rank":  5,
+        "name":  "リネ",
+        "gender":  "男",
+        "element":  "炎",
+        "weapons":  "弓",
+        "from":  "フォンテーヌ",
+        "version":  "4.0",
+        "hiragana":  "りね"
+    },
+    {
+        "rank":  5,
+        "name":  "ヌヴィレット",
+        "gender":  "男",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "フォンテーヌ",
+        "version":  "4.1",
+        "hiragana":  "ぬヴぃれっと"
+    },
+    {
+        "rank":  5,
+        "name":  "リオセスリ",
+        "gender":  "男",
+        "element":  "氷",
+        "weapons":  "法器",
+        "from":  "フォンテーヌ",
+        "version":  "4.1",
+        "hiragana":  "りおせすり"
+    },
+    {
+        "rank":  4,
+        "name":  "シャルロット",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "法器",
+        "from":  "フォンテーヌ",
+        "version":  "4.2",
+        "hiragana":  "しゃるろっと"
+    },
+    {
+        "rank":  5,
+        "name":  "フリーナ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "片手剣",
+        "from":  "フォンテーヌ",
+        "version":  "4.2",
+        "hiragana":  "ふりーな"
+    },
+    {
+        "rank":  4,
+        "name":  "シュヴルーズ",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "長柄武器",
+        "from":  "フォンテーヌ",
+        "version":  "4.3",
+        "hiragana":  "しゅぶるーず"
+    },
+    {
+        "rank":  5,
+        "name":  "ナヴィア",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "両手剣",
+        "from":  "フォンテーヌ",
+        "version":  "4.3",
+        "hiragana":  "なぶぃあ"
+    },
+    {
+        "rank":  4,
+        "name":  "嘉明",
+        "gender":  "男",
+        "element":  "炎",
+        "weapons":  "両手剣",
+        "from":  "璃月",
+        "version":  "4.4",
+        "hiragana":  "がみん"
+    },
+    {
+        "rank":  5,
+        "name":  "閑雲",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "璃月",
+        "version":  "4.4",
+        "hiragana":  "かんうん"
+    },
+    {
+        "rank":  5,
+        "name":  "千織",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "片手剣",
+        "from":  "稲妻",
+        "version":  "4.5",
+        "hiragana":  "ちおり"
+    },
+    {
+        "rank":  5,
+        "name":  "アルレッキーノ",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "長柄武器",
+        "from":  "スネージナヤ",
+        "version":  "4.6",
+        "hiragana":  "あるれっきーの"
+    },
+    {
+        "rank":  4,
+        "name":  "セトス",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "弓",
+        "from":  "スメール",
+        "version":  "4.7",
+        "hiragana":  "せとす"
+    },
+    {
+        "rank":  5,
+        "name":  "クロリンデ",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "片手剣",
+        "from":  "フォンテーヌ",
+        "version":  "4.7",
+        "hiragana":  "くろりんで"
+    },
+    {
+        "rank":  5,
+        "name":  "シグウィン",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "弓",
+        "from":  "フォンテーヌ",
+        "version":  "4.7",
+        "hiragana":  "しぐうぃん"
+    },
+    {
+        "rank":  5,
+        "name":  "エミリエ",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "長柄武器",
+        "from":  "フォンテーヌ",
+        "version":  "4.8",
+        "hiragana":  "えみりえ"
+    },
+    {
+        "rank":  4,
+        "name":  "カチーナ",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "長柄武器",
+        "from":  "ナタ",
+        "version":  "5.0",
+        "hiragana":  "かちーな"
+    },
+    {
+        "rank":  5,
+        "name":  "キィニチ",
+        "gender":  "男",
+        "element":  "草",
+        "weapons":  "両手剣",
+        "from":  "ナタ",
+        "version":  "5.0",
+        "hiragana":  "きぃにち"
+    },
+    {
+        "rank":  5,
+        "name":  "ムアラニ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "ナタ",
+        "version":  "5.0",
+        "hiragana":  "むあらに"
+    },
+    {
+        "rank":  5,
+        "name":  "シロネン",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "片手剣",
+        "from":  "ナタ",
+        "version":  "5.1",
+        "hiragana":  "しろねん"
+    },
+    {
+        "rank":  5,
+        "name":  "チャスカ",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "弓",
+        "from":  "ナタ",
+        "version":  "5.2",
+        "hiragana":  "ちゃすか"
+    },
+    {
+        "rank":  4,
+        "name":  "オロルン",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "弓",
+        "from":  "ナタ",
+        "version":  "5.2",
+        "hiragana":  "おろるん"
+    },
+    {
+        "rank":  4,
+        "name":  "藍硯",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "璃月",
+        "version":  "5.3",
+        "hiragana":  "らんやん"
+    },
+    {
+        "rank":  5,
+        "name":  "シトラリ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "法器",
+        "from":  "ナタ",
+        "version":  "5.3",
+        "hiragana":  "してらり"
+    },
+    {
+        "rank":  5,
+        "name":  "マーヴィカ",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "両手剣",
+        "from":  "ナタ",
+        "version":  "5.3",
+        "hiragana":  "まーぶぃか"
+    },
+    {
+        "rank":  5,
+        "name":  "夢見月瑞希",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "稲妻",
+        "version":  "5.4",
+        "hiragana":  "ゆめみづきみずき"
+    },
+    {
+        "rank":  4,
+        "name":  "イアンサ",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "長柄武器",
+        "from":  "ナタ",
+        "version":  "5.5",
+        "hiragana":  "いあんさ"
+    },
+    {
+        "rank":  5,
+        "name":  "ヴァレサ",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "法器",
+        "from":  "ナタ",
+        "version":  "5.5",
+        "hiragana":  "ヴぁれさ"
+    },
+    {
+        "rank":  5,
+        "name":  "エスコフィエ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "長柄武器",
+        "from":  "フォンテーヌ",
+        "version":  "5.6",
+        "hiragana":  "えすこふぃえ"
+    },
+    {
+        "rank":  4,
+        "name":  "イファ",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "ナタ",
+        "version":  "5.6",
+        "hiragana":  "いふぁ"
+    },
+    {
+        "rank":  4,
+        "name":  "ダリア",
+        "gender":  "男",
+        "element":  "水",
+        "weapons":  "片手剣",
+        "from":  "モンド",
+        "version":  "5.7",
+        "hiragana":  "だりあ"
+    },
+    {
+        "rank":  5,
+        "name":  "スカーク",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "片手剣",
+        "from":  "なし",
+        "version":  "5.7",
+        "hiragana":  "すかーく"
+    },
+    {
+        "rank":  5,
+        "name":  "イネファ",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "長柄武器",
+        "from":  "ナド・クライ",
+        "version":  "5.8",
+        "hiragana":  "いねふぁ"
+    },
+    {
+        "rank":  4,
+        "name":  "アイノ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "両手剣",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "あいの"
+    },
+    {
+        "rank":  5,
+        "name":  "フリンズ",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "長柄武器",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "ふりんず"
+    },
+    {
+        "rank":  5,
+        "name":  "ラウマ",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "法器",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "らうま"
+    },
+    {
+        "rank":  5,
+        "name":  "ネフェル",
+        "gender":  "女",
+        "element":  "草",
+        "weapons":  "法器",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "ねふぇる"
+    },
+    {
+        "rank":  5,
+        "name":  "ドゥリン",
+        "gender":  "男",
+        "element":  "炎",
+        "weapons":  "片手剣",
+        "from":  "モンド",
+        "version":  "6",
+        "hiragana":  "どぅりん"
+    },
+    {
+        "rank":  4,
+        "name":  "ヤフォダ",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "弓",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "やふぉだ"
+    },
+    {
+        "rank":  5,
+        "name":  "兹白",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "片手剣",
+        "from":  "璃月",
+        "version":  "6",
+        "hiragana":  "しはく"
+    },
+    {
+        "rank":  5,
+        "name":  "コロンビーナ",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "ころんびーな"
+    },
+    {
+        "rank":  4,
+        "name":  "イルーガ",
+        "gender":  "男",
+        "element":  "岩",
+        "weapons":  "長柄武器",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "いるーが"
+    },
+    {
+        "rank":  5,
+        "name":  "ファルカ",
+        "gender":  "男",
+        "element":  "風",
+        "weapons":  "両手剣",
+        "from":  "モンド",
+        "version":  "6",
+        "hiragana":  "ふぁるか"
+    },
+    {
+        "rank":  5,
+        "name":  "リンネア",
+        "gender":  "女",
+        "element":  "岩",
+        "weapons":  "片手剣",
+        "from":  "ナド・クライ",
+        "version":  "6",
+        "hiragana":  "りんねあ"
+    },
+    {
+        "rank":  5,
+        "name":  "ローエン",
+        "gender":  "男",
+        "element":  "氷",
+        "weapons":  "長柄武器",
+        "from":  "モンド",
+        "version":  "6",
+        "hiragana":  "ろーえん"
+    },
+    {
+        "rank":  4,
+        "name":  "プルーネ",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "法器",
+        "from":  "モンド",
+        "version":  "6",
+        "hiragana":  "ぷるーね"
+    },
+    {
+        "rank":  5,
+        "name":  "ニコ",
+        "gender":  "女",
+        "element":  "炎",
+        "weapons":  "法器",
+        "from":  "なし",
+        "version":  "6",
+        "hiragana":  "にこ"
+    },
+    {
+        "rank":  5,
+        "name":  "サンドローネ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "両手剣",
+        "from":  "スネージナヤ",
+        "version":  "6",
+        "hiragana":  "さんどろーね"
+    },
+    {
+        "rank":  5,
+        "name":  "オデット",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "片手剣",
+        "from":  "スネージナヤ",
+        "version":  "7.0",
+        "hiragana":  "おでっと"
+    },
+    {
+        "rank":  4,
+        "name":  "アリョーシャ",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "長柄武器",
+        "from":  "スネージナヤ",
+        "version":  "7.0",
+        "hiragana":  "ありょーしゃ"
+    },
+    {
+        "rank":  5,
+        "name":  "ヴェスナ",
+        "gender":  "女",
+        "element":  "風",
+        "weapons":  "片手剣",
+        "from":  "スネージナヤ",
+        "version":  "7.1",
+        "hiragana":  "ヴぇすな"
+    },
+    {
+        "rank":  4,
+        "name":  "バレリー",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "片手剣",
+        "from":  "スネージナヤ",
+        "version":  "7.2",
+        "hiragana":  "ばれりー"
+    },
+    {
+        "rank":  5,
+        "name":  "ミティヤ",
+        "gender":  "男",
+        "element":  "雷",
+        "weapons":  "法器",
+        "from":  "スネージナヤ",
+        "version":  "7.2",
+        "hiragana":  "みてぃや"
+    },
+    {
+        "rank":  5,
+        "name":  "アナスターシャ",
+        "gender":  "女",
+        "element":  "氷",
+        "weapons":  "長柄武器",
+        "from":  "スネージナヤ",
+        "version":  "7.3",
+        "hiragana":  "あなすたーしゃ"
+    },
+    {
+        "rank":  5,
+        "name":  "ダニカ",
+        "gender":  "女",
+        "element":  "雷",
+        "weapons":  "両手剣",
+        "from":  "スネージナヤ",
+        "version":  "7.3",
+        "hiragana":  "だにか"
+    }
+]
