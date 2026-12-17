@@ -624,7 +624,7 @@ function normalizeSearchText(value) {
         .toLocaleLowerCase("ja-JP")
         .normalize("NFKC")
         .replace(/[\s・]/g, "")
-        .replace(/[ァ-ヴ]/g, char =>
+        .replace(/[ァ-ブ]/g, char =>
             String.fromCharCode(char.charCodeAt(0) - 0x60)
         );
 }
