@@ -412,23 +412,33 @@ function renderCharacters() {
 
     const keyword =
         normalizeSearchText(nameSearch.value);
+    const fullNameSearchMatches = new Set();
 
 
     const filteredCharacters =
         characters.filter(character => {
 
             const searchTerms =
-                characterSearchIndex.get(character.name) || [];
+                characterSearchIndex.get(character.name) || {
+                    partial: [],
+                    exact: []
+                };
 
-            const nameMatch = searchTerms.some(value =>
+            const nameMatch = searchTerms.partial.some(value =>
                 value.includes(keyword)
             );
+            const fullNameMatch = keyword !== "" &&
+                searchTerms.exact.some(value => value === keyword);
+
+            if (fullNameMatch) {
+                fullNameSearchMatches.add(character.name);
+            }
 
 
             // すべての条件をチェック
             return (
 
-                nameMatch &&
+                (nameMatch || fullNameMatch) &&
 
                 matchesFilter(
                     character,
@@ -533,6 +543,16 @@ function renderCharacters() {
 
             name.textContent =
                 character.name;
+
+            if (fullNameSearchMatches.has(character.name)) {
+                const tag =
+                    document.createElement("span");
+                tag.className =
+                    "character-name-tag";
+                tag.textContent =
+                    "本名";
+                name.appendChild(tag);
+            }
 
 
             // ======================
@@ -687,9 +707,14 @@ function buildCharacterSearchIndex() {
         const aliases =
             characterAliases.get(character.name) || {};
 
-        const terms = [
+        const partialTerms = [
             character.name,
-            character.hiragana,
+            character.hiragana
+        ]
+            .filter(Boolean)
+            .map(normalizeSearchText);
+
+        const exactTerms = [
             aliases.fullname,
             aliases.reading
         ]
@@ -698,7 +723,10 @@ function buildCharacterSearchIndex() {
 
         characterSearchIndex.set(
             character.name,
-            terms
+            {
+                partial: partialTerms,
+                exact: exactTerms
+            }
         );
     });
 }
