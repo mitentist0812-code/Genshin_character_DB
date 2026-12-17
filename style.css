@@ -159,6 +159,13 @@ h1 {
     color: var(--success);
 }
 
+.quiz-message.special {
+    color: #9c5b00;
+    font-size: 1.05rem;
+    text-shadow: 0 0 10px rgba(255, 193, 7, 0.35);
+    animation: special-message 650ms ease;
+}
+
 .quiz-message.error {
     color: var(--error);
 }
@@ -259,6 +266,52 @@ h1 {
     height: 100%;
     object-fit: cover;
     object-position: center top;
+}
+
+.quiz-tile.special-answer {
+    border: 3px solid #f2b632;
+    background: linear-gradient(145deg, #fff8d8, #fff);
+    box-shadow: 0 0 0 3px rgba(242, 182, 50, 0.2), 0 10px 24px rgba(156, 91, 0, 0.2);
+    animation: special-reveal 700ms ease;
+}
+
+.special-answer-badge {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    padding: 3px 7px;
+    border: 1px solid #d89c1d;
+    border-radius: 999px;
+    background: rgba(255, 248, 216, 0.94);
+    color: #8b5600;
+    font-size: 0.7rem;
+    font-weight: 800;
+    box-shadow: 0 2px 6px rgba(110, 76, 0, 0.18);
+}
+
+@keyframes special-reveal {
+    0% {
+        opacity: 0.35;
+        transform: scale(0.88) rotate(-2deg);
+    }
+    55% {
+        transform: scale(1.06) rotate(1deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes special-message {
+    0% {
+        opacity: 0;
+        transform: translateY(6px) scale(0.92);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 /* 炎 */

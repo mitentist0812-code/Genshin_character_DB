@@ -3,9 +3,12 @@
 // ==============================
 
 const QUIZ_JSON_PATH = "./genshin_characters_sorted_by_version.json";
+const QUIZ_NAME_CSV_PATH = "./name.csv";
 
 let allCharacters = [];
+let alternateAnswers = new Map();
 let guessedCharacters = new Set();
+let specialGuesses = new Set();
 let startTime = null;
 let timerInterval = null;
 
@@ -50,6 +53,7 @@ document.querySelectorAll(".mode-button").forEach(button => {
 
 function startQuiz() {
     guessedCharacters.clear();
+    specialGuesses.clear();
     quizInput.value = "";
     quizMessage.textContent = "";
     quizMessage.className = "quiz-message";
@@ -142,6 +146,9 @@ function renderQuizGrid() {
             
             if (guessedCharacters.has(character.name)) {
                 tile.classList.add("guessed");
+                if (specialGuesses.has(character.name)) {
+                    tile.classList.add("special-answer");
+                }
                 
                 // 画像を表示
                 const img = document.createElement("img");
@@ -156,6 +163,13 @@ function renderQuizGrid() {
                 };
                 
                 tile.appendChild(img);
+
+                if (specialGuesses.has(character.name)) {
+                    const badge = document.createElement("span");
+                    badge.className = "special-answer-badge";
+                    badge.textContent = "別解";
+                    tile.appendChild(badge);
+                }
             } else {
                 tile.textContent = "?";
             }
@@ -197,12 +211,22 @@ quizInput.addEventListener("keypress", (event) => {
         return;
     }
     
-    // 名前またはひらがな読みで比較
-    const matchedCharacter = allCharacters.find(char => {
-        const nameMatch = char.name.toLowerCase() === input.toLowerCase();
-        const hiraganaMatch = char.hiragana && char.hiragana.toLowerCase() === input.toLowerCase();
-        return nameMatch || hiraganaMatch;
+    const normalizedInput = normalizeAnswer(input);
+    const standardMatch = allCharacters.find(char => {
+        const standardAnswers = [char.name, char.hiragana].filter(Boolean);
+        return standardAnswers.some(answer =>
+            normalizeAnswer(answer) === normalizedInput
+        );
     });
+
+    const alternateMatch = standardMatch ? null : allCharacters.find(char => {
+        const alternates = alternateAnswers.get(char.name) || [];
+        return alternates.some(answer =>
+            normalizeAnswer(answer) === normalizedInput
+        );
+    });
+    const matchedCharacter = standardMatch || alternateMatch;
+    const isSpecialAnswer = Boolean(alternateMatch);
     
     if (!matchedCharacter) {
         showMessage("❌ そのキャラクターはいません", "error");
@@ -215,7 +239,12 @@ quizInput.addEventListener("keypress", (event) => {
     }
     
     guessedCharacters.add(matchedCharacter.name);
-    showMessage("✅ 正解！", "success");
+    if (isSpecialAnswer) {
+        specialGuesses.add(matchedCharacter.name);
+        showMessage("✨ 本名・フルネーム正解！", "special");
+    } else {
+        showMessage("✅ 正解！", "success");
+    }
     renderQuizGrid();
     
     if (guessedCharacters.size === allCharacters.length) {
@@ -238,6 +267,85 @@ function showMessage(text, type) {
         quizMessage.textContent = "";
         quizMessage.className = "quiz-message";
     }, 1500);
+}
+
+
+function normalizeAnswer(value) {
+    return value
+        .toLocaleLowerCase("ja-JP")
+        .normalize("NFKC")
+        .replace(/\s+/g, "");
+}
+
+
+function parseCsv(text) {
+    const rows = [];
+    let row = [];
+    let field = "";
+    let quoted = false;
+
+    for (let index = 0; index < text.length; index += 1) {
+        const char = text[index];
+
+        if (char === "\"") {
+            if (quoted && text[index + 1] === "\"") {
+                field += "\"";
+                index += 1;
+            } else {
+                quoted = !quoted;
+            }
+        } else if (char === "," && !quoted) {
+            row.push(field);
+            field = "";
+        } else if ((char === "\n" || char === "\r") && !quoted) {
+            if (char === "\r" && text[index + 1] === "\n") {
+                index += 1;
+            }
+            row.push(field);
+            if (row.some(value => value !== "")) {
+                rows.push(row);
+            }
+            row = [];
+            field = "";
+        } else {
+            field += char;
+        }
+    }
+
+    if (quoted) {
+        throw new Error("CSVの引用符が閉じられていません。");
+    }
+
+    if (field !== "" || row.length > 0) {
+        row.push(field);
+        rows.push(row);
+    }
+
+    return rows;
+}
+
+
+function buildAlternateAnswers(csvText) {
+    const [headers, ...rows] = parseCsv(csvText.replace(/^\uFEFF/, ""));
+    const nameIndex = headers.indexOf("name");
+    const fullNameIndex = headers.indexOf("fullname");
+    const readingIndex = headers.indexOf("reading");
+
+    if (nameIndex < 0 || fullNameIndex < 0) {
+        throw new Error("name.csvにnameまたはfullname列がありません。");
+    }
+
+    const answers = new Map();
+    rows.forEach(row => {
+        const name = row[nameIndex]?.trim();
+        if (!name) return;
+
+        const values = [row[fullNameIndex], row[readingIndex]]
+            .filter(answer => answer && normalizeAnswer(answer) !== normalizeAnswer(name));
+        answers.set(name, values);
+    });
+
+    return answers;
 }
 
 
@@ -367,20 +475,27 @@ quizGiveUp.addEventListener("click", () => {
 
 async function initQuiz() {
     try {
-        const response = await fetch(QUIZ_JSON_PATH);
+        const [characterResponse, nameResponse] = await Promise.all([
+            fetch(QUIZ_JSON_PATH),
+            fetch(QUIZ_NAME_CSV_PATH)
+        ]);
         
-        if (!response.ok) {
-            throw new Error(`JSON読み込み失敗: ${response.status}`);
+        if (!characterResponse.ok) {
+            throw new Error(`JSON読み込み失敗: ${characterResponse.status}`);
         }
-        
-        allCharacters = await response.json();
+        if (!nameResponse.ok) {
+            throw new Error(`別解CSV読み込み失敗: ${nameResponse.status}`);
+        }
+
+        allCharacters = await characterResponse.json();
+        alternateAnswers = buildAlternateAnswers(await nameResponse.text());
         updateStats();
         
     } catch (error) {
         console.error("クイズ初期化エラー:", error);
         quizGrid.innerHTML = `
             <div class="no-result">
-                JSONを読み込めませんでした。
+                クイズデータを読み込めませんでした。
             </div>
         `;
     }
