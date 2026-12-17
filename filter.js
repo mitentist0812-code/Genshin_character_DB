@@ -425,7 +425,7 @@ function renderCharacters() {
                 };
 
             const nameMatch = searchTerms.partial.some(value =>
-                value.includes(keyword)
+                value.startsWith(keyword)
             );
             const fullNameMatch = keyword !== "" &&
                 searchTerms.exact.some(value => value === keyword);
