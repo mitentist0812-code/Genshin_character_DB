@@ -568,10 +568,17 @@ button.active {
     .character-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 8px;
+        width: 100%;
     }
 
     .character-card {
+        min-width: 0;
+        width: 100%;
         border-radius: 8px;
+    }
+
+    .character-image {
+        max-width: 100%;
     }
 
     .character-name {
@@ -608,9 +615,12 @@ button.active {
     .quiz-section {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 7px;
+        width: 100%;
     }
 
     .quiz-tile {
+        min-width: 0;
+        width: 100%;
         min-height: 0;
         padding: 5px;
         border-radius: 7px;
