@@ -30,7 +30,15 @@ const quizGiveUp = document.querySelector("#quizGiveUp");
 document.querySelectorAll(".mode-button").forEach(button => {
     button.addEventListener("click", () => {
         const mode = button.dataset.mode;
-        
+        const switchingFromQuiz =
+            mode !== "quiz" &&
+            !quizMode.classList.contains("hidden");
+
+        if (switchingFromQuiz &&
+            !confirm("クイズを中断して検索モードに切り替えますか？")) {
+            return;
+        }
+
         document.querySelectorAll(".mode-button").forEach(b => b.classList.remove("active"));
         button.classList.add("active");
         
