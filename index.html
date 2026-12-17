@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>原神キャラクター検索</title>
-    <link rel="stylesheet" href="style.css?v=20261217-mobile">
+    <link rel="stylesheet" href="style.css?v=20261217-ui">
 </head>
 
 <body>
@@ -32,6 +32,10 @@
                         <span class="stat-label">当てた数</span>
                         <span class="stat-value" id="quizCount">0</span>
                     </div>
+                    <div class="stat-item special-count hidden" id="quizSpecialCountItem">
+                        <span class="stat-label">本名で正解</span>
+                        <span class="stat-value" id="quizSpecialCount">0</span>
+                    </div>
                     <div class="stat-item">
                         <span class="stat-label">残り</span>
                         <span class="stat-value" id="quizRemaining">0</span>
@@ -41,6 +45,9 @@
                         <span class="stat-value" id="quizTimer">00:00</span>
                     </div>
                 </div>
+                <button type="button" id="quizGiveUp" class="give-up-button">
+                    ギブアップ
+                </button>
             </div>
 
             <div class="quiz-input-area">
@@ -55,9 +62,6 @@
 
             <div class="quiz-grid" id="quizGrid"></div>
 
-            <button type="button" id="quizGiveUp" class="give-up-button">
-                ギブアップ
-            </button>
         </div>
     </section>
 

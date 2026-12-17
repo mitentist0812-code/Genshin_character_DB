@@ -509,6 +509,28 @@ function renderCharacters() {
 
             card.className =
                 "character-card";
+            card.tabIndex = 0;
+            card.setAttribute("role", "button");
+            card.setAttribute(
+                "aria-label",
+                `${character.name}の詳細を表示`
+            );
+            card.addEventListener(
+                "click",
+                () => showCharacterDetails(
+                    character,
+                    fullNameSearchMatches.has(character.name)
+                )
+            );
+            card.addEventListener("keydown", event => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    showCharacterDetails(
+                        character,
+                        fullNameSearchMatches.has(character.name)
+                    );
+                }
+            });
 
 
             // ======================
@@ -616,6 +638,158 @@ function renderCharacters() {
         fragment
     );
 
+}
+
+
+function showCharacterDetails(character, isSecretNameMatch = false) {
+    const alias =
+        characterAliases.get(character.name);
+
+    const dialog =
+        document.createElement("dialog");
+    dialog.className =
+        "character-detail-dialog";
+
+    const panel =
+        document.createElement("div");
+    panel.className =
+        "character-detail-panel";
+    if (isSecretNameMatch && alias?.fullname) {
+        panel.classList.add("secret-name-unlocked");
+    }
+
+    const closeButton =
+        document.createElement("button");
+    closeButton.type =
+        "button";
+    closeButton.className =
+        "character-detail-close";
+    closeButton.setAttribute(
+        "aria-label",
+        "詳細を閉じる"
+    );
+    closeButton.textContent =
+        "×";
+
+    const image =
+        document.createElement("img");
+    image.className =
+        "character-detail-image";
+    image.src =
+        `${CHARACTER_IMAGE_DIR}${character.name}.png`;
+    image.alt =
+        character.name;
+
+    const heading =
+        document.createElement("div");
+    heading.className =
+        "character-detail-heading";
+
+    const title =
+        document.createElement("h2");
+    title.textContent =
+        character.name;
+    heading.appendChild(title);
+
+    if (isSecretNameMatch && alias?.fullname) {
+        const unlocked =
+            document.createElement("div");
+        unlocked.className =
+            "secret-name-label";
+        unlocked.textContent =
+            "本名";
+        heading.appendChild(unlocked);
+
+        const fullName =
+            document.createElement("p");
+        fullName.className =
+            "character-detail-fullname";
+        fullName.textContent =
+            alias.fullname;
+        heading.appendChild(fullName);
+    }
+
+    const details =
+        document.createElement("dl");
+    details.className =
+        "character-detail-list";
+
+    const fields = [
+        ["レアリティ", `${character.rank}★`],
+        ["性別", character.gender],
+        ["元素", character.element],
+        ["武器", character.weapons],
+        ["所属地域", character.from],
+        ["実装バージョン", character.version]
+    ];
+
+    if (character.hiragana) {
+        fields.push(["ひらがな", character.hiragana]);
+    }
+    if (isSecretNameMatch && alias?.reading) {
+        fields.push(["本名の読み", alias.reading]);
+    }
+
+    fields.forEach(([label, value]) => {
+        const term =
+            document.createElement("dt");
+        term.textContent =
+            label;
+
+        const description =
+            document.createElement("dd");
+        description.textContent =
+            value;
+
+        details.append(
+            term,
+            description
+        );
+    });
+
+    const gameWithLink =
+        document.createElement("a");
+    gameWithLink.className =
+        "character-detail-link";
+    gameWithLink.href =
+        character.gamewithUrl ||
+        `https://gamewith.jp/genshin/search/results?query=${encodeURIComponent(character.name)}`;
+    gameWithLink.target =
+        "_blank";
+    gameWithLink.rel =
+        "noopener noreferrer";
+    gameWithLink.textContent =
+        "詳しく調べる ↗";
+
+    panel.append(
+        closeButton,
+        image,
+        heading,
+        details,
+        gameWithLink
+    );
+    dialog.appendChild(panel);
+    document.body.appendChild(dialog);
+
+    const close = () => {
+        dialog.close();
+        dialog.remove();
+    };
+
+    closeButton.addEventListener(
+        "click",
+        close
+    );
+    dialog.addEventListener("click", event => {
+        if (event.target === dialog) {
+            close();
+        }
+    });
+    dialog.addEventListener("cancel", event => {
+        event.preventDefault();
+        close();
+    });
+    dialog.showModal();
 }
 
 
@@ -827,7 +1001,7 @@ async function init() {
         // nameSearchも空
         //
         // ↓
-        // 117人全員表示
+        // 全キャラクターを表示
         // ==========================
 
         renderCharacters();

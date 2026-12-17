@@ -63,7 +63,7 @@
 
 ### JSON ファイル
 **genshin_characters_sorted_by_version.json**
-- 123人のキャラクターデータ
+- 124人のキャラクターデータ
 - 各キャラクターのプロパティ:
   - `name`: キャラクター名
   - `rank`: レアリティ (4 or 5)

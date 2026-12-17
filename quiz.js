@@ -9,6 +9,7 @@ let allCharacters = [];
 let alternateAnswers = new Map();
 let guessedCharacters = new Set();
 let specialGuesses = new Set();
+let specialAnimations = new Set();
 let startTime = null;
 let timerInterval = null;
 
@@ -16,6 +17,8 @@ const quizInput = document.querySelector("#quizInput");
 const quizGrid = document.querySelector("#quizGrid");
 const quizCount = document.querySelector("#quizCount");
 const quizRemaining = document.querySelector("#quizRemaining");
+const quizSpecialCountItem = document.querySelector("#quizSpecialCountItem");
+const quizSpecialCount = document.querySelector("#quizSpecialCount");
 const quizTimer = document.querySelector("#quizTimer");
 const quizMessage = document.querySelector("#quizMessage");
 const quizMode = document.querySelector("#quizMode");
@@ -35,7 +38,7 @@ document.querySelectorAll(".mode-button").forEach(button => {
             !quizMode.classList.contains("hidden");
 
         if (switchingFromQuiz &&
-            !confirm("クイズを中断して検索モードに切り替えますか？")) {
+            !confirm("クイズを中断して検索モードに切り替えますか？\n回答内容は失われます。")) {
             return;
         }
 
@@ -62,7 +65,9 @@ document.querySelectorAll(".mode-button").forEach(button => {
 function startQuiz() {
     guessedCharacters.clear();
     specialGuesses.clear();
+    specialAnimations.clear();
     quizInput.value = "";
+    updateStats();
     quizMessage.textContent = "";
     quizMessage.className = "quiz-message";
     
@@ -110,7 +115,7 @@ function updateTimer() {
 // クイズグリッド表示（元素別）
 // ==============================
 
-function renderQuizGrid() {
+function renderQuizGrid(showAll = false) {
     quizGrid.innerHTML = "";
     
     // 元素の順序
@@ -152,10 +157,15 @@ function renderQuizGrid() {
             tile.className = "quiz-tile";
             tile.classList.add(`element-${element}`);
             
-            if (guessedCharacters.has(character.name)) {
-                tile.classList.add("guessed");
+            if (guessedCharacters.has(character.name) || showAll) {
+                tile.classList.add(
+                    guessedCharacters.has(character.name) ? "guessed" : "failed"
+                );
                 if (specialGuesses.has(character.name)) {
                     tile.classList.add("special-answer");
+                    if (specialAnimations.has(character.name)) {
+                        tile.classList.add("special-answer-animate");
+                    }
                 }
                 
                 // 画像を表示
@@ -199,9 +209,12 @@ function renderQuizGrid() {
 function updateStats() {
     const count = guessedCharacters.size;
     const remaining = allCharacters.length - count;
+    const specialCount = specialGuesses.size;
     
     quizCount.textContent = count;
     quizRemaining.textContent = remaining;
+    quizSpecialCount.textContent = specialCount;
+    quizSpecialCountItem.classList.toggle("hidden", specialCount === 0);
 }
 
 
@@ -249,11 +262,13 @@ quizInput.addEventListener("keypress", (event) => {
     guessedCharacters.add(matchedCharacter.name);
     if (isSpecialAnswer) {
         specialGuesses.add(matchedCharacter.name);
+        specialAnimations.add(matchedCharacter.name);
         showMessage("✨ 本名・フルネーム正解！", "special");
     } else {
         showMessage("✅ 正解！", "success");
     }
     renderQuizGrid();
+    specialAnimations.clear();
     
     if (guessedCharacters.size === allCharacters.length) {
         clearQuiz();
@@ -402,7 +417,7 @@ function showClearScreen(finalTime, count) {
                 <p>クリアタイム: <strong>${finalTime}</strong></p>
             </div>
             <div class="clear-actions">
-                <button class="btn-primary" onclick="location.reload()">
+                <button class="btn-primary" onclick="restartQuiz()">
                     もう一度プレイ
                 </button>
                 <button class="btn-secondary" onclick="copyResult('${finalTime}', ${count}, ${totalCount})">
@@ -433,6 +448,20 @@ https://[URL]`;
 }
 
 
+function restartQuiz() {
+    document.querySelectorAll(".clear-screen").forEach(screen => screen.remove());
+    quizInput.disabled = false;
+    searchMode.classList.add("hidden");
+    quizMode.classList.remove("hidden");
+    document.querySelectorAll(".mode-button").forEach(button => {
+        button.classList.toggle("active", button.dataset.mode === "quiz");
+    });
+    startTime = null;
+    quizTimer.textContent = "00:00";
+    startQuiz();
+}
+
+
 // ==============================
 // ギブアップ
 // ==============================
@@ -447,18 +476,10 @@ quizGiveUp.addEventListener("click", () => {
     
     quizInput.disabled = true;
     
-    // 未当てのキャラを表示
-    allCharacters.forEach(character => {
-        if (!guessedCharacters.has(character.name)) {
-            guessedCharacters.add(character.name);
-        }
-    });
-    
-    renderQuizGrid();
-    
     const finalTime = quizTimer.textContent;
-    const count = guessedCharacters.size - (allCharacters.length - guessedCharacters.size);
-    const actualCount = allCharacters.length - (allCharacters.length - guessedCharacters.size);
+    const actualCount = guessedCharacters.size;
+
+    renderQuizGrid(true);
     
     setTimeout(() => {
         const giveupScreen = document.createElement("div");
@@ -471,7 +492,7 @@ quizGiveUp.addEventListener("click", () => {
                     <p>経過時間: <strong>${finalTime}</strong></p>
                 </div>
                 <div class="clear-actions">
-                    <button class="btn-primary" onclick="location.reload()">
+                    <button class="btn-primary" onclick="restartQuiz()">
                         もう一度プレイ
                     </button>
                 </div>

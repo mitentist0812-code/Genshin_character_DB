@@ -2,6 +2,7 @@
     {
         "rank":  4,
         "name":  "アンバー",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230389",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "弓",
@@ -12,6 +13,7 @@
     {
         "rank":  4,
         "name":  "バーバラ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230386",
         "gender":  "女",
         "element":  "水",
         "weapons":  "法器",
@@ -22,6 +24,7 @@
     {
         "rank":  4,
         "name":  "ベネット",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230381",
         "gender":  "男",
         "element":  "炎",
         "weapons":  "片手剣",
@@ -32,6 +35,7 @@
     {
         "rank":  5,
         "name":  "ディルック",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230385",
         "gender":  "男",
         "element":  "炎",
         "weapons":  "両手剣",
@@ -42,6 +46,7 @@
     {
         "rank":  4,
         "name":  "フィッシュル",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230379",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "弓",
@@ -52,6 +57,7 @@
     {
         "rank":  5,
         "name":  "ジン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230390",
         "gender":  "女",
         "element":  "風",
         "weapons":  "片手剣",
@@ -62,6 +68,7 @@
     {
         "rank":  4,
         "name":  "ガイア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230387",
         "gender":  "男",
         "element":  "氷",
         "weapons":  "片手剣",
@@ -72,6 +79,7 @@
     {
         "rank":  5,
         "name":  "クレー",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230382",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "法器",
@@ -82,6 +90,7 @@
     {
         "rank":  4,
         "name":  "ノエル",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230380",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "両手剣",
@@ -92,6 +101,7 @@
     {
         "rank":  4,
         "name":  "レザー",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230384",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "両手剣",
@@ -102,6 +112,7 @@
     {
         "rank":  4,
         "name":  "スクロース",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230378",
         "gender":  "女",
         "element":  "風",
         "weapons":  "法器",
@@ -112,6 +123,7 @@
     {
         "rank":  5,
         "name":  "ウェンティ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230383",
         "gender":  "男",
         "element":  "風",
         "weapons":  "弓",
@@ -122,6 +134,7 @@
     {
         "rank":  4,
         "name":  "リサ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230388",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "法器",
@@ -132,6 +145,7 @@
     {
         "rank":  5,
         "name":  "モナ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230377",
         "gender":  "女",
         "element":  "水",
         "weapons":  "法器",
@@ -142,6 +156,7 @@
     {
         "rank":  4,
         "name":  "北斗",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230375",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "両手剣",
@@ -152,6 +167,7 @@
     {
         "rank":  4,
         "name":  "重雲",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230371",
         "gender":  "男",
         "element":  "氷",
         "weapons":  "両手剣",
@@ -162,6 +178,7 @@
     {
         "rank":  5,
         "name":  "刻晴",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230369",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "片手剣",
@@ -172,6 +189,7 @@
     {
         "rank":  4,
         "name":  "凝光",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230374",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "法器",
@@ -182,6 +200,7 @@
     {
         "rank":  5,
         "name":  "七七",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230370",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "片手剣",
@@ -192,6 +211,7 @@
     {
         "rank":  4,
         "name":  "香菱",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230373",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "長柄武器",
@@ -202,6 +222,7 @@
     {
         "rank":  4,
         "name":  "行秋",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230372",
         "gender":  "男",
         "element":  "水",
         "weapons":  "片手剣",
@@ -212,6 +233,7 @@
     {
         "rank":  4,
         "name":  "ディオナ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/235609",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "弓",
@@ -222,6 +244,7 @@
     {
         "rank":  4,
         "name":  "辛炎",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/235610",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "両手剣",
@@ -232,6 +255,7 @@
     {
         "rank":  5,
         "name":  "鍾離",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/235612",
         "gender":  "男",
         "element":  "岩",
         "weapons":  "長柄武器",
@@ -242,6 +266,7 @@
     {
         "rank":  5,
         "name":  "タルタリヤ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/235611",
         "gender":  "男",
         "element":  "水",
         "weapons":  "弓",
@@ -252,6 +277,7 @@
     {
         "rank":  5,
         "name":  "アルベド",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/239750",
         "gender":  "男",
         "element":  "岩",
         "weapons":  "片手剣",
@@ -262,6 +288,7 @@
     {
         "rank":  5,
         "name":  "甘雨",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/239580",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "弓",
@@ -272,6 +299,7 @@
     {
         "rank":  5,
         "name":  "胡桃",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/246939",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "長柄武器",
@@ -282,6 +310,7 @@
     {
         "rank":  5,
         "name":  "魈",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/230376",
         "gender":  "男",
         "element":  "風",
         "weapons":  "長柄武器",
@@ -292,6 +321,7 @@
     {
         "rank":  4,
         "name":  "ロサリア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/246443",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "長柄武器",
@@ -302,6 +332,7 @@
     {
         "rank":  5,
         "name":  "エウルア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/270011",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "両手剣",
@@ -312,6 +343,7 @@
     {
         "rank":  4,
         "name":  "煙緋",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/270102",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "法器",
@@ -322,6 +354,7 @@
     {
         "rank":  5,
         "name":  "楓原万葉",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/280280",
         "gender":  "男",
         "element":  "風",
         "weapons":  "片手剣",
@@ -332,6 +365,7 @@
     {
         "rank":  5,
         "name":  "神里綾華",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/239751",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "片手剣",
@@ -342,6 +376,7 @@
     {
         "rank":  4,
         "name":  "早柚",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/281894",
         "gender":  "女",
         "element":  "風",
         "weapons":  "両手剣",
@@ -352,6 +387,7 @@
     {
         "rank":  5,
         "name":  "宵宮",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/281895",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "弓",
@@ -362,6 +398,7 @@
     {
         "rank":  4,
         "name":  "九条裟羅",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/287122",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "弓",
@@ -372,6 +409,7 @@
     {
         "rank":  5,
         "name":  "雷電将軍",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/287125",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "長柄武器",
@@ -382,6 +420,7 @@
     {
         "rank":  5,
         "name":  "珊瑚宮心海",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/287120",
         "gender":  "女",
         "element":  "水",
         "weapons":  "法器",
@@ -392,6 +431,7 @@
     {
         "rank":  5,
         "name":  "アーロイ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/288521",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "弓",
@@ -402,6 +442,7 @@
     {
         "rank":  4,
         "name":  "トーマ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/287123",
         "gender":  "男",
         "element":  "炎",
         "weapons":  "長柄武器",
@@ -412,6 +453,7 @@
     {
         "rank":  5,
         "name":  "荒瀧一斗",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/297791",
         "gender":  "男",
         "element":  "岩",
         "weapons":  "両手剣",
@@ -422,6 +464,7 @@
     {
         "rank":  4,
         "name":  "ゴロー",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/287121",
         "gender":  "男",
         "element":  "岩",
         "weapons":  "弓",
@@ -432,6 +475,7 @@
     {
         "rank":  5,
         "name":  "申鶴",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/308836",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "長柄武器",
@@ -442,6 +486,7 @@
     {
         "rank":  4,
         "name":  "雲菫",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/308835",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "長柄武器",
@@ -452,6 +497,7 @@
     {
         "rank":  5,
         "name":  "八重神子",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/287124",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "法器",
@@ -462,6 +508,7 @@
     {
         "rank":  5,
         "name":  "神里綾人",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/318000",
         "gender":  "男",
         "element":  "水",
         "weapons":  "片手剣",
@@ -472,6 +519,7 @@
     {
         "rank":  5,
         "name":  "夜蘭",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/326055",
         "gender":  "女",
         "element":  "水",
         "weapons":  "弓",
@@ -482,6 +530,7 @@
     {
         "rank":  4,
         "name":  "久岐忍",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/326059",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "片手剣",
@@ -492,6 +541,7 @@
     {
         "rank":  4,
         "name":  "鹿野院平蔵",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/344025",
         "gender":  "男",
         "element":  "風",
         "weapons":  "法器",
@@ -502,6 +552,7 @@
     {
         "rank":  4,
         "name":  "コレイ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/351605",
         "gender":  "女",
         "element":  "草",
         "weapons":  "弓",
@@ -512,6 +563,7 @@
     {
         "rank":  4,
         "name":  "ドリー",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/351606",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "両手剣",
@@ -522,6 +574,7 @@
     {
         "rank":  5,
         "name":  "ティナリ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/351607",
         "gender":  "男",
         "element":  "草",
         "weapons":  "弓",
@@ -532,6 +585,7 @@
     {
         "rank":  4,
         "name":  "キャンディス",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/360000",
         "gender":  "女",
         "element":  "水",
         "weapons":  "長柄武器",
@@ -542,6 +596,7 @@
     {
         "rank":  5,
         "name":  "セノ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/353772",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "長柄武器",
@@ -552,6 +607,7 @@
     {
         "rank":  5,
         "name":  "ニィロウ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/353789",
         "gender":  "女",
         "element":  "水",
         "weapons":  "片手剣",
@@ -562,6 +618,7 @@
     {
         "rank":  4,
         "name":  "レイラ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/364146",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "片手剣",
@@ -572,6 +629,7 @@
     {
         "rank":  5,
         "name":  "ナヒーダ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/353771",
         "gender":  "女",
         "element":  "草",
         "weapons":  "法器",
@@ -582,6 +640,7 @@
     {
         "rank":  4,
         "name":  "ファルザン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/370490",
         "gender":  "女",
         "element":  "風",
         "weapons":  "弓",
@@ -592,6 +651,7 @@
     {
         "rank":  5,
         "name":  "放浪者",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/370493",
         "gender":  "男",
         "element":  "風",
         "weapons":  "法器",
@@ -602,6 +662,7 @@
     {
         "rank":  4,
         "name":  "ヨォーヨ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/378309",
         "gender":  "女",
         "element":  "草",
         "weapons":  "長柄武器",
@@ -612,6 +673,7 @@
     {
         "rank":  5,
         "name":  "アルハイゼン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/353774",
         "gender":  "男",
         "element":  "草",
         "weapons":  "片手剣",
@@ -622,6 +684,7 @@
     {
         "rank":  4,
         "name":  "ミカ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/363812",
         "gender":  "男",
         "element":  "氷",
         "weapons":  "長柄武器",
@@ -632,6 +695,7 @@
     {
         "rank":  5,
         "name":  "ディシア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/353779",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "両手剣",
@@ -642,6 +706,7 @@
     {
         "rank":  5,
         "name":  "白朮",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/269138",
         "gender":  "男",
         "element":  "草",
         "weapons":  "法器",
@@ -652,16 +717,18 @@
     {
         "rank":  4,
         "name":  "カーヴェ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/370602",
         "gender":  "男",
         "element":  "草",
         "weapons":  "両手剣",
         "from":  "スメール",
         "version":  "3.6",
-        "hiragana":  "かーべ"
+        "hiragana":  "かーヴぇ"
     },
     {
         "rank":  4,
         "name":  "綺良々",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/394856",
         "gender":  "女",
         "element":  "草",
         "weapons":  "片手剣",
@@ -672,6 +739,7 @@
     {
         "rank":  4,
         "name":  "フレミネ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407247",
         "gender":  "男",
         "element":  "氷",
         "weapons":  "両手剣",
@@ -682,6 +750,7 @@
     {
         "rank":  4,
         "name":  "リネット",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407246",
         "gender":  "女",
         "element":  "風",
         "weapons":  "片手剣",
@@ -692,6 +761,7 @@
     {
         "rank":  5,
         "name":  "リネ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407245",
         "gender":  "男",
         "element":  "炎",
         "weapons":  "弓",
@@ -702,6 +772,7 @@
     {
         "rank":  5,
         "name":  "ヌヴィレット",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407253",
         "gender":  "男",
         "element":  "水",
         "weapons":  "法器",
@@ -712,6 +783,7 @@
     {
         "rank":  5,
         "name":  "リオセスリ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407252",
         "gender":  "男",
         "element":  "氷",
         "weapons":  "法器",
@@ -722,6 +794,7 @@
     {
         "rank":  4,
         "name":  "シャルロット",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/398291",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "法器",
@@ -732,6 +805,7 @@
     {
         "rank":  5,
         "name":  "フリーナ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407254",
         "gender":  "女",
         "element":  "水",
         "weapons":  "片手剣",
@@ -742,26 +816,29 @@
     {
         "rank":  4,
         "name":  "シュヴルーズ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/424395",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "長柄武器",
         "from":  "フォンテーヌ",
         "version":  "4.3",
-        "hiragana":  "しゅぶるーず"
+        "hiragana":  "しゅヴるーず"
     },
     {
         "rank":  5,
         "name":  "ナヴィア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407248",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "両手剣",
         "from":  "フォンテーヌ",
         "version":  "4.3",
-        "hiragana":  "なぶぃあ"
+        "hiragana":  "なヴぃあ"
     },
     {
         "rank":  4,
         "name":  "嘉明",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/430618",
         "gender":  "男",
         "element":  "炎",
         "weapons":  "両手剣",
@@ -772,6 +849,7 @@
     {
         "rank":  5,
         "name":  "閑雲",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/430617",
         "gender":  "女",
         "element":  "風",
         "weapons":  "法器",
@@ -782,6 +860,7 @@
     {
         "rank":  5,
         "name":  "千織",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/429434",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "片手剣",
@@ -792,6 +871,7 @@
     {
         "rank":  5,
         "name":  "アルレッキーノ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/420288",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "長柄武器",
@@ -802,6 +882,7 @@
     {
         "rank":  4,
         "name":  "セトス",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/445005",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "弓",
@@ -812,6 +893,7 @@
     {
         "rank":  5,
         "name":  "クロリンデ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407249",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "片手剣",
@@ -822,6 +904,7 @@
     {
         "rank":  5,
         "name":  "シグウィン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/407250",
         "gender":  "女",
         "element":  "水",
         "weapons":  "弓",
@@ -832,6 +915,7 @@
     {
         "rank":  5,
         "name":  "エミリエ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/452208",
         "gender":  "女",
         "element":  "草",
         "weapons":  "長柄武器",
@@ -842,6 +926,7 @@
     {
         "rank":  4,
         "name":  "カチーナ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456741",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "長柄武器",
@@ -852,6 +937,7 @@
     {
         "rank":  5,
         "name":  "キィニチ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456744",
         "gender":  "男",
         "element":  "草",
         "weapons":  "両手剣",
@@ -862,6 +948,7 @@
     {
         "rank":  5,
         "name":  "ムアラニ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456740",
         "gender":  "女",
         "element":  "水",
         "weapons":  "法器",
@@ -872,6 +959,7 @@
     {
         "rank":  5,
         "name":  "シロネン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456750",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "片手剣",
@@ -882,6 +970,7 @@
     {
         "rank":  5,
         "name":  "チャスカ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456749",
         "gender":  "女",
         "element":  "風",
         "weapons":  "弓",
@@ -892,6 +981,7 @@
     {
         "rank":  4,
         "name":  "オロルン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456746",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "弓",
@@ -902,6 +992,7 @@
     {
         "rank":  4,
         "name":  "藍硯",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/475431",
         "gender":  "女",
         "element":  "風",
         "weapons":  "法器",
@@ -912,6 +1003,7 @@
     {
         "rank":  5,
         "name":  "シトラリ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456748",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "法器",
@@ -922,16 +1014,18 @@
     {
         "rank":  5,
         "name":  "マーヴィカ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456743",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "両手剣",
         "from":  "ナタ",
         "version":  "5.3",
-        "hiragana":  "まーぶぃか"
+        "hiragana":  "まーヴぃか"
     },
     {
         "rank":  5,
         "name":  "夢見月瑞希",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/481253",
         "gender":  "女",
         "element":  "風",
         "weapons":  "法器",
@@ -942,6 +1036,7 @@
     {
         "rank":  4,
         "name":  "イアンサ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/456751",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "長柄武器",
@@ -952,6 +1047,7 @@
     {
         "rank":  5,
         "name":  "ヴァレサ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/485224",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "法器",
@@ -962,6 +1058,7 @@
     {
         "rank":  5,
         "name":  "エスコフィエ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/491968",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "長柄武器",
@@ -972,6 +1069,7 @@
     {
         "rank":  4,
         "name":  "イファ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/468168",
         "gender":  "男",
         "element":  "風",
         "weapons":  "法器",
@@ -982,6 +1080,7 @@
     {
         "rank":  4,
         "name":  "ダリア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/495234",
         "gender":  "男",
         "element":  "水",
         "weapons":  "片手剣",
@@ -992,6 +1091,7 @@
     {
         "rank":  5,
         "name":  "スカーク",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/424273",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "片手剣",
@@ -1002,6 +1102,7 @@
     {
         "rank":  5,
         "name":  "イネファ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/504401",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "長柄武器",
@@ -1012,6 +1113,7 @@
     {
         "rank":  4,
         "name":  "アイノ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510856",
         "gender":  "女",
         "element":  "水",
         "weapons":  "両手剣",
@@ -1022,6 +1124,7 @@
     {
         "rank":  5,
         "name":  "フリンズ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510863",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "長柄武器",
@@ -1032,6 +1135,7 @@
     {
         "rank":  5,
         "name":  "ラウマ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/508396",
         "gender":  "女",
         "element":  "草",
         "weapons":  "法器",
@@ -1042,6 +1146,7 @@
     {
         "rank":  5,
         "name":  "ネフェル",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510866",
         "gender":  "女",
         "element":  "草",
         "weapons":  "法器",
@@ -1052,6 +1157,7 @@
     {
         "rank":  5,
         "name":  "ドゥリン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510865",
         "gender":  "男",
         "element":  "炎",
         "weapons":  "片手剣",
@@ -1062,6 +1168,7 @@
     {
         "rank":  4,
         "name":  "ヤフォダ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510861",
         "gender":  "女",
         "element":  "風",
         "weapons":  "弓",
@@ -1072,6 +1179,7 @@
     {
         "rank":  5,
         "name":  "兹白",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/534265",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "片手剣",
@@ -1082,6 +1190,7 @@
     {
         "rank":  5,
         "name":  "コロンビーナ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510862",
         "gender":  "女",
         "element":  "水",
         "weapons":  "法器",
@@ -1092,6 +1201,7 @@
     {
         "rank":  4,
         "name":  "イルーガ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/534374",
         "gender":  "男",
         "element":  "岩",
         "weapons":  "長柄武器",
@@ -1102,6 +1212,7 @@
     {
         "rank":  5,
         "name":  "ファルカ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/495235",
         "gender":  "男",
         "element":  "風",
         "weapons":  "両手剣",
@@ -1112,6 +1223,7 @@
     {
         "rank":  5,
         "name":  "リンネア",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/547664",
         "gender":  "女",
         "element":  "岩",
         "weapons":  "片手剣",
@@ -1122,6 +1234,7 @@
     {
         "rank":  5,
         "name":  "ローエン",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/545106",
         "gender":  "男",
         "element":  "氷",
         "weapons":  "長柄武器",
@@ -1132,6 +1245,7 @@
     {
         "rank":  4,
         "name":  "プルーネ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/553324",
         "gender":  "女",
         "element":  "風",
         "weapons":  "法器",
@@ -1142,6 +1256,7 @@
     {
         "rank":  5,
         "name":  "ニコ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510857",
         "gender":  "女",
         "element":  "炎",
         "weapons":  "法器",
@@ -1152,6 +1267,7 @@
     {
         "rank":  5,
         "name":  "サンドローネ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/510859",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "両手剣",
@@ -1162,6 +1278,7 @@
     {
         "rank":  5,
         "name":  "オデット",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565497",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "片手剣",
@@ -1172,6 +1289,7 @@
     {
         "rank":  4,
         "name":  "アリョーシャ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565494",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "長柄武器",
@@ -1182,6 +1300,7 @@
     {
         "rank":  5,
         "name":  "ヴェスナ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565510",
         "gender":  "女",
         "element":  "風",
         "weapons":  "片手剣",
@@ -1190,8 +1309,20 @@
         "hiragana":  "ヴぇすな"
     },
     {
+        "rank":  5,
+        "name":  "ヴォジャニーツァ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565491",
+        "gender":  "女",
+        "element":  "水",
+        "weapons":  "法器",
+        "from":  "スネージナヤ",
+        "version":  "7.1",
+        "hiragana":  "ヴぉじゃにーつぁ"
+    },
+    {
         "rank":  4,
         "name":  "バレリー",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565499",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "片手剣",
@@ -1202,6 +1333,7 @@
     {
         "rank":  5,
         "name":  "ミティヤ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565495",
         "gender":  "男",
         "element":  "雷",
         "weapons":  "法器",
@@ -1212,6 +1344,7 @@
     {
         "rank":  5,
         "name":  "アナスターシャ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565492",
         "gender":  "女",
         "element":  "氷",
         "weapons":  "長柄武器",
@@ -1222,6 +1355,7 @@
     {
         "rank":  5,
         "name":  "ダニカ",
+        "gamewithUrl":  "https://gamewith.jp/genshin/article/show/565500",
         "gender":  "女",
         "element":  "雷",
         "weapons":  "両手剣",
