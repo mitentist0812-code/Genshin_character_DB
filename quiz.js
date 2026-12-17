@@ -274,7 +274,13 @@ function normalizeAnswer(value) {
     return value
         .toLocaleLowerCase("ja-JP")
         .normalize("NFKC")
-        .replace(/\s+/g, "");
+        .replace(/[\s・]/g, "")
+        .replace(/[\u30a1-\u30fa]/g, char =>
+            char === "ヴ"
+                ? char
+                : String.fromCharCode(char.charCodeAt(0) - 0x60)
+        )
+        .replace(/ゔ/g, "ヴ");
 }
 
 
