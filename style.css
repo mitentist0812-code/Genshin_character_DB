@@ -552,7 +552,7 @@ button.active {
 
 @media (max-width: 800px) {
     .container {
-        width: min(100% - 20px, 680px);
+        width: min(calc(100% - 20px), 680px);
         padding-top: 28px;
     }
 
@@ -566,8 +566,30 @@ button.active {
     }
 
     .character-grid {
-        grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
-        gap: 12px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .character-card {
+        border-radius: 8px;
+    }
+
+    .character-name {
+        min-height: 2.5em;
+        padding: 7px 6px 2px;
+        font-size: 0.75rem;
+        line-height: 1.25;
+    }
+
+    .character-rank {
+        padding: 0 6px;
+        font-size: 0.65rem;
+        letter-spacing: 0.03em;
+    }
+
+    .character-meta {
+        padding: 3px 6px 8px;
+        font-size: 0.62rem;
     }
 
     .quiz-container {
@@ -583,8 +605,23 @@ button.active {
         font-size: 1.5rem;
     }
 
-    .quiz-grid {
-        grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    .quiz-section {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .quiz-tile {
+        min-height: 0;
+        padding: 5px;
+        border-radius: 7px;
+        font-size: 0.8rem;
+    }
+}
+
+@media (min-width: 440px) and (max-width: 800px) {
+    .character-grid,
+    .quiz-section {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 }
 
