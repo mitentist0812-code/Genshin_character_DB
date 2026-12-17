@@ -4,6 +4,7 @@
 // ==============================
 
 const JSON_PATH = "./genshin_characters_sorted_by_version.json";
+const NAME_CSV_PATH = "./name.csv";
 
 const CHARACTER_IMAGE_DIR = "./character/";
 const ELEMENT_IMAGE_DIR = "./element/";
@@ -49,6 +50,8 @@ const REGIONS = [
 // ==============================
 
 let characters = [];
+const characterAliases = new Map();
+const characterSearchIndex = new Map();
 
 let filterMode = "radio";
 
@@ -408,19 +411,18 @@ function matchesFilter(
 function renderCharacters() {
 
     const keyword =
-        nameSearch.value
-            .trim()
-            .toLowerCase();
+        normalizeSearchText(nameSearch.value);
 
 
     const filteredCharacters =
         characters.filter(character => {
 
-            // 名前
-            const nameMatch =
-                character.name
-                    .toLowerCase()
-                    .includes(keyword);
+            const searchTerms =
+                characterSearchIndex.get(character.name) || [];
+
+            const nameMatch = searchTerms.some(value =>
+                value.includes(keyword)
+            );
 
 
             // すべての条件をチェック
@@ -597,6 +599,111 @@ function renderCharacters() {
 }
 
 
+function normalizeSearchText(value) {
+    return String(value)
+        .toLocaleLowerCase("ja-JP")
+        .normalize("NFKC")
+        .replace(/[\s・]/g, "")
+        .replace(/[ァ-ヴ]/g, char =>
+            String.fromCharCode(char.charCodeAt(0) - 0x60)
+        );
+}
+
+
+function parseNameCsv(text) {
+    const rows = [];
+    let row = [];
+    let field = "";
+    let quoted = false;
+
+    for (let index = 0; index < text.length; index += 1) {
+        const char = text[index];
+
+        if (char === "\"") {
+            if (quoted && text[index + 1] === "\"") {
+                field += "\"";
+                index += 1;
+            } else {
+                quoted = !quoted;
+            }
+        } else if (char === "," && !quoted) {
+            row.push(field);
+            field = "";
+        } else if ((char === "\n" || char === "\r") && !quoted) {
+            if (char === "\r" && text[index + 1] === "\n") {
+                index += 1;
+            }
+            row.push(field);
+            if (row.some(value => value !== "")) {
+                rows.push(row);
+            }
+            row = [];
+            field = "";
+        } else {
+            field += char;
+        }
+    }
+
+    if (quoted) {
+        throw new Error("name.csvの引用符が閉じられていません。");
+    }
+
+    if (field !== "" || row.length > 0) {
+        row.push(field);
+        rows.push(row);
+    }
+
+    return rows;
+}
+
+
+function loadCharacterAliases(csvText) {
+    const [headers, ...rows] = parseNameCsv(csvText.replace(/^\uFEFF/, ""));
+    const nameIndex = headers.indexOf("name");
+    const fullNameIndex = headers.indexOf("fullname");
+    const readingIndex = headers.indexOf("reading");
+
+    if (nameIndex < 0 || fullNameIndex < 0 || readingIndex < 0) {
+        throw new Error("name.csvに必要な列がありません。");
+    }
+
+    characterAliases.clear();
+    rows.forEach(row => {
+        const name = row[nameIndex]?.trim();
+        if (!name) return;
+
+        characterAliases.set(name, {
+            fullname: row[fullNameIndex] || "",
+            reading: row[readingIndex] || ""
+        });
+    });
+}
+
+
+function buildCharacterSearchIndex() {
+    characterSearchIndex.clear();
+
+    characters.forEach(character => {
+        const aliases =
+            characterAliases.get(character.name) || {};
+
+        const terms = [
+            character.name,
+            character.hiragana,
+            aliases.fullname,
+            aliases.reading
+        ]
+            .filter(Boolean)
+            .map(normalizeSearchText);
+
+        characterSearchIndex.set(
+            character.name,
+            terms
+        );
+    });
+}
+
+
 // ==============================
 // 名前検索
 // ==============================
@@ -654,8 +761,11 @@ async function init() {
 
     try {
 
-        const response =
-            await fetch(JSON_PATH);
+        const [response, nameResponse] =
+            await Promise.all([
+                fetch(JSON_PATH),
+                fetch(NAME_CSV_PATH)
+            ]);
 
 
         if (!response.ok) {
@@ -666,9 +776,16 @@ async function init() {
 
         }
 
+        if (!nameResponse.ok) {
+            throw new Error(
+                `名前データ読み込み失敗: ${nameResponse.status}`
+            );
+        }
 
         characters =
             await response.json();
+        loadCharacterAliases(await nameResponse.text());
+        buildCharacterSearchIndex();
 
 
         // フィルターボタン作成
@@ -694,12 +811,12 @@ async function init() {
         console.error(error);
 
         resultCount.textContent =
-            "JSONを読み込めませんでした。";
+            "キャラクターデータを読み込めませんでした。";
 
 
         characterList.innerHTML = `
             <div class="no-result">
-                JSONを読み込めませんでした。<br>
+                キャラクターデータを読み込めませんでした。<br>
                 VS CodeのLive Serverなどで
                 起動してください。
             </div>

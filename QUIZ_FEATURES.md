@@ -55,7 +55,7 @@
 - **quiz.js**: クイズゲーム機能のメイン JavaScriptファイル
 
 ### 修正されたファイル
-- **genshin_DB.html**: モード切り替え UI とクイズ画面を追加
+- **index.html**: モード切り替え UI とクイズ画面を追加
 - **style.css**: クイズモードのスタイルを追加
 - **filter.js**: JSON パスをソート版に変更
 
@@ -120,7 +120,7 @@
 ```bash
 cd genshin/
 node server.js
-# ブラウザで http://localhost:8080/genshin_DB.html を開く
+# ブラウザで http://localhost:8080/ を開く
 ```
 
 ### 検証項目

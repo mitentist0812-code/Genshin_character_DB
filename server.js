@@ -27,8 +27,8 @@ const server = http.createServer((request, response) => {
         return;
     }
 
-    if (requestPath === '/') {
-        requestPath = '/genshin_DB.html';
+    if (requestPath === '/' || requestPath === '/genshin_DB.html') {
+        requestPath = '/index.html';
     }
 
     const filePath = path.resolve(root, `.${requestPath}`);
